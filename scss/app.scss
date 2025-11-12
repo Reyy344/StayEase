@@ -1,0 +1,129 @@
+@import "components/variable";
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Montserrat";
+    background: #a7ebf2;
+    background: linear-gradient(
+        90deg,
+        rgba(167, 235, 242, 1) 0%,
+        rgba(84, 172, 191, 1) 15%,
+        rgba(38, 101, 140, 1) 48%,
+        rgba(2, 56, 89, 1) 84%,
+        rgba(1, 28, 64, 1) 100%
+    );
+
+    .navigation-user {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 999;
+        display: flex;
+        height: 80px;
+        justify-content: space-evenly;
+        width: 100vw;
+        transition: 0.4s;
+
+        .left {
+            display: flex;
+            align-items: center;
+
+            a {
+                background-color: $color-secondary;
+                padding: 10px;
+                border-radius: 10px;
+                font-family: "Poppins";
+                font-size: $font-size-2xl;
+                font-weight: 800;
+                text-decoration: none;
+                color: $color-primary;
+                display: flex;
+                margin-left: 10px;
+
+                span {
+                    font-weight: 500;
+                }
+            }
+        }
+
+        .middle {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            a {
+                font-size: $font-size-l;
+                font-weight: 600;
+                text-decoration: none;
+                color: $color-primary;
+            }
+            a:hover {
+                color: white;
+            }
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            gap: 15px;
+            a {
+                font-size: $font-size-l;
+                font-weight: 600;
+                text-decoration: none;
+                color: $color-primary;
+            }
+            a:hover {
+                color: white;
+            }
+
+            form {
+                button {
+                    font-size: $font-size-l;
+                    font-weight: 600;
+                    text-decoration: none;
+                    color: $color-accent;
+                    background-color: #a7ebf2;
+                    padding: 10px;
+                    border-radius: 10px;
+                    border: none;
+                    cursor: pointer;
+                }
+                button:hover {
+                    background-color: $color-secondary;
+                    color: $color-primary;
+                }
+            }
+        }
+    }
+}
+
+.dashboard-container {
+    .dashboard-image {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+        img {
+            aspect-ratio: 15/8.03;
+            width: 100%;
+            filter: brightness(60%);
+            z-index: -1;
+        }
+
+        h1 {
+            position: absolute;
+            color: white;
+            font-size: 3rem;
+        }
+
+        p {
+            position: absolute;
+            color: white;
+            margin-top: 130px;
+            font-size: 1.5rem;
+        }
+    }
+}

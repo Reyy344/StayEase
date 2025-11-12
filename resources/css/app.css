@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Montserrat";
+  background: #a7ebf2;
+  background: linear-gradient(90deg, rgb(167, 235, 242) 0%, rgb(84, 172, 191) 15%, rgb(38, 101, 140) 48%, rgb(2, 56, 89) 84%, rgb(1, 28, 64) 100%);
+}
+body .navigation-user {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  display: flex;
+  height: 80px;
+  justify-content: space-evenly;
+  width: 100vw;
+  transition: 0.4s;
+}
+body .navigation-user .left {
+  display: flex;
+  align-items: center;
+}
+body .navigation-user .left a {
+  background-color: #26658c;
+  padding: 10px;
+  border-radius: 10px;
+  font-family: "Poppins";
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: #a7ebf2;
+  display: flex;
+  margin-left: 10px;
+}
+body .navigation-user .left a span {
+  font-weight: 500;
+}
+body .navigation-user .middle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+body .navigation-user .middle a {
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #a7ebf2;
+}
+body .navigation-user .middle a:hover {
+  color: white;
+}
+body .navigation-user .right {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 15px;
+}
+body .navigation-user .right a {
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #a7ebf2;
+}
+body .navigation-user .right a:hover {
+  color: white;
+}
+body .navigation-user .right form button {
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #023859;
+  background-color: #a7ebf2;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+body .navigation-user .right form button:hover {
+  background-color: #26658c;
+  color: #a7ebf2;
+}
+
+.dashboard-container .dashboard-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.dashboard-container .dashboard-image img {
+  aspect-ratio: 15/8.03;
+  width: 100%;
+  filter: brightness(60%);
+  z-index: -1;
+}
+.dashboard-container .dashboard-image h1 {
+  position: absolute;
+  color: white;
+  font-size: 3rem;
+}
+.dashboard-container .dashboard-image p {
+  position: absolute;
+  color: white;
+  margin-top: 130px;
+  font-size: 1.5rem;
+}
+
+/*# sourceMappingURL=app.css.map */
